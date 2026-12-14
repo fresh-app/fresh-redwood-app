@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This template is retired.** [Fresh App Factory](https://fresh-app.github.io/) no longer updates this repository because the Redwood generator failed too often, and the repository is archived.
+>
+> The factory has no Redwood template now. See [fresh-app.github.io](https://fresh-app.github.io/) for all current templates.
+
 # README
 
 Welcome to [RedwoodJS](https://redwoodjs.com)!
